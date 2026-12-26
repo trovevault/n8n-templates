@@ -1,0 +1,127 @@
+{
+  "name": "TroveVault — Copa Libertadores Results & Tables",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-manual-1",
+      "name": "When clicking Execute Workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/trovevault~copa-libertadores-results-tables/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.APIFY_TOKEN }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "apify-http-run-2",
+      "name": "Run Copa Libertadores Results & Tables",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        500,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "manual",
+        "duplicateItem": false,
+        "assignments": {
+          "assignments": [
+            {
+              "id": "actor-id-field",
+              "name": "actorId",
+              "value": "trovevault/copa-libertadores-results-tables",
+              "type": "string"
+            },
+            {
+              "id": "result-field",
+              "name": "data",
+              "value": "={{ $json }}",
+              "type": "object"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "format-output-3",
+      "name": "Format Output",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        760,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Copa Libertadores Results & Tables\n\n1. Set environment variable `APIFY_TOKEN` in n8n.\n2. Edit the JSON body in **Run Copa Libertadores Results & Tables**.\n3. Docs & Store: https://apify.com/trovevault/copa-libertadores-results-tables",
+        "height": 220,
+        "width": 340
+      },
+      "id": "sticky-note-4",
+      "name": "Setup Guide",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        220,
+        40
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking Execute Workflow": {
+      "main": [
+        [
+          {
+            "node": "Run Copa Libertadores Results & Tables",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Copa Libertadores Results & Tables": {
+      "main": [
+        [
+          {
+            "node": "Format Output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateSource": "trovevault-growth-engine",
+    "actorId": "trovevault/copa-libertadores-results-tables",
+    "storeUrl": "https://apify.com/trovevault/copa-libertadores-results-tables"
+  }
+}

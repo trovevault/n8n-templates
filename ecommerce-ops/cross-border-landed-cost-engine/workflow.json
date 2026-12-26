@@ -1,0 +1,127 @@
+{
+  "name": "TroveVault — Cross-Border Landed Cost & Marketplace Margin Engine",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-manual-1",
+      "name": "When clicking Execute Workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/trovevault~cross-border-landed-cost-engine/run-sync-get-dataset-items",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.APIFY_TOKEN }}"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "apify-http-run-2",
+      "name": "Run Cross-Border Landed Cost & Marketplace Margin Engine",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        500,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "manual",
+        "duplicateItem": false,
+        "assignments": {
+          "assignments": [
+            {
+              "id": "actor-id-field",
+              "name": "actorId",
+              "value": "trovevault/cross-border-landed-cost-engine",
+              "type": "string"
+            },
+            {
+              "id": "result-field",
+              "name": "data",
+              "value": "={{ $json }}",
+              "type": "object"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "format-output-3",
+      "name": "Format Output",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        760,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Cross-Border Landed Cost & Marketplace Margin Engine\n\n1. Set environment variable `APIFY_TOKEN` in n8n.\n2. Edit the JSON body in **Run Cross-Border Landed Cost & Marketplace Margin Engine**.\n3. Docs & Store: https://apify.com/trovevault/cross-border-landed-cost-engine",
+        "height": 220,
+        "width": 340
+      },
+      "id": "sticky-note-4",
+      "name": "Setup Guide",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        220,
+        40
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking Execute Workflow": {
+      "main": [
+        [
+          {
+            "node": "Run Cross-Border Landed Cost & Marketplace Margin Engine",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Cross-Border Landed Cost & Marketplace Margin Engine": {
+      "main": [
+        [
+          {
+            "node": "Format Output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateSource": "trovevault-growth-engine",
+    "actorId": "trovevault/cross-border-landed-cost-engine",
+    "storeUrl": "https://apify.com/trovevault/cross-border-landed-cost-engine"
+  }
+}
