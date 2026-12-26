@@ -1,6 +1,6 @@
 # TroveVault n8n Workflow Templates (148 Workflows)
 
-Ready-to-import `.json` n8n workflows (with setup Sticky Notes) for e-commerce ops, RegTech compliance, B2B RevOps, ETL, and AI agents.
+n8n workflows that run TroveVault Actors on Apify. Most are starters: they run one Actor with a working example and leave the destination to you.
 
 ## Quick Start
 1. Pick a workflow `.json` below and import it into n8n (**Workflows → Import from File**).

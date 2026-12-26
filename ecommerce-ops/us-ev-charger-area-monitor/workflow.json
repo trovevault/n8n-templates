@@ -4,36 +4,25 @@
     {
       "parameters": {},
       "id": "trigger-manual-1",
-      "name": "When clicking Execute Workflow",
+      "name": "Start by hand",
       "type": "n8n-nodes-base.manualTrigger",
       "typeVersion": 1,
       "position": [
-        240,
-        300
+        0,
+        200
       ]
     },
     {
       "parameters": {
         "method": "POST",
         "url": "https://api.apify.com/v2/acts/trovevault~us-ev-charger-area-monitor/run-sync-get-dataset-items",
-        "sendHeaders": true,
-        "headerParameters": {
-          "parameters": [
-            {
-              "name": "Authorization",
-              "value": "=Bearer {{ $env.APIFY_TOKEN }}"
-            },
-            {
-              "name": "Content-Type",
-              "value": "application/json"
-            }
-          ]
-        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{}",
+        "jsonBody": "{\n  \"states\": [\n    \"CA\"\n  ],\n  \"zipCodes\": [],\n  \"accessTypes\": [\n    \"public\"\n  ],\n  \"connectorTypes\": []\n}",
         "options": {
-          "timeout": 120000
+          "timeout": 310000
         }
       },
       "id": "apify-http-run-2",
@@ -41,74 +30,32 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        500,
-        300
+        260,
+        200
       ]
     },
     {
       "parameters": {
-        "mode": "manual",
-        "duplicateItem": false,
-        "assignments": {
-          "assignments": [
-            {
-              "id": "actor-id-field",
-              "name": "actorId",
-              "value": "trovevault/us-ev-charger-area-monitor",
-              "type": "string"
-            },
-            {
-              "id": "result-field",
-              "name": "data",
-              "value": "={{ $json }}",
-              "type": "object"
-            }
-          ]
-        },
-        "options": {}
-      },
-      "id": "format-output-3",
-      "name": "Format Output",
-      "type": "n8n-nodes-base.set",
-      "typeVersion": 3.4,
-      "position": [
-        760,
-        300
-      ]
-    },
-    {
-      "parameters": {
-        "content": "## US EV Charger Area Monitor\n\n1. Set environment variable `APIFY_TOKEN` in n8n.\n2. Edit the JSON body in **Run US EV Charger Area Monitor**.\n3. Docs & Store: https://apify.com/trovevault/us-ev-charger-area-monitor",
-        "height": 220,
-        "width": 340
+        "content": "## US EV Charger Area Monitor\n\n### How it works\nThis starter workflow runs the US EV Charger Area Monitor Actor on Apify and returns one n8n item per result. Monitors US EV charging stations by state, city, ZIP, network, pricing, connectors, and status. Export data, run via API, schedule and monitor runs, or integrate with other tools.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run US EV Charger Area Monitor**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/us-ev-charger-area-monitor\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
+        "height": 760,
+        "width": 480
       },
       "id": "sticky-note-4",
-      "name": "Setup Guide",
+      "name": "Overview",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        220,
-        40
+        -540,
+        0
       ]
     }
   ],
   "connections": {
-    "When clicking Execute Workflow": {
+    "Start by hand": {
       "main": [
         [
           {
             "node": "Run US EV Charger Area Monitor",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Run US EV Charger Area Monitor": {
-      "main": [
-        [
-          {
-            "node": "Format Output",
             "type": "main",
             "index": 0
           }
