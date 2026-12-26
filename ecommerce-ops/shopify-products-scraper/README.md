@@ -1,18 +1,21 @@
-# n8n Workflow Template: Shopify Products Scraper
+# Get Slack alerts when Shopify store prices change
 
-Automate **Shopify Products Scraper** (`trovevault/shopify-products-scraper`) directly inside n8n with zero scraping setup.
+This n8n workflow checks the Shopify stores you list every morning and posts one Slack message with only what changed: prices, new products, and items that sold out or came back. When nothing changed, it stays quiet.
 
-- **Vertical:** E-Commerce Ops, Catalog & Margin
-- **Target Personas:** E-Commerce Managers, Merchandising Ops, Pricing Analysts
-- **Actor Store Page:** https://apify.com/trovevault/shopify-products-scraper?utm_source=n8n-template&utm_medium=organic&utm_campaign=trovevault-growth-engine&utm_content=shopify-products-scraper
+## Set up
 
-## How to import
-1. Open n8n → **Workflows** → **Import from File** and select `n8n-template.json`.
-2. Set the environment variable `APIFY_TOKEN` in n8n (or replace `{{ $env.APIFY_TOKEN }}` in the HTTP Request node header).
-3. Adjust the JSON body in **Run Shopify Products Scraper** to match your data.
-4. Click **Execute Workflow** to test and connect downstream nodes (Slack, Google Sheets, HubSpot, Webhook).
+1. In n8n, open **Workflows**, choose **Import from File**, and select `workflow.json`.
+2. In **Get products from Shopify stores**, add a Bearer Auth credential with your Apify API token.
+3. In **Send changes to Slack**, connect your Slack account and invite the app to your channel.
+4. In **Settings**, enter your stores, the product limit per store, the smallest price change to report, and the channel name.
+5. Run it once by hand. The first run saves the starting prices and sends no message.
+6. Publish the workflow.
 
-## Sample Input
-```json
-{}
-```
+The workflow creates its data table on the first run. Tested on n8n 2.50.20.
+
+## Cost and limits
+
+- The product data comes from the [Shopify Products Scraper](https://apify.com/trovevault/shopify-products-scraper) on Apify, which charges per product. Start with a low product limit.
+- It works with public Shopify stores only.
+- The Apify request must finish within 5 minutes, so split long store lists.
+- It compares the lowest variant price of each product, and skips the comparison when the currency changed.

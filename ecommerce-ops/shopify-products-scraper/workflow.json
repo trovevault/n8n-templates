@@ -1,114 +1,439 @@
 {
-  "name": "TroveVault — Shopify Products Scraper",
+  "name": "Get Slack alerts when Shopify store prices change with Apify",
   "nodes": [
     {
-      "parameters": {},
-      "id": "trigger-manual-1",
-      "name": "When clicking Execute Workflow",
-      "type": "n8n-nodes-base.manualTrigger",
+      "parameters": {
+        "content": "## Get Slack alerts when Shopify store prices change\n\n### How it works\nThis workflow is for store owners and pricing teams who follow other Shopify stores. Every morning it collects the current products of the stores you list, using the Shopify Products Scraper on Apify. It compares each product with the price saved by the last run, then posts one Slack message with price changes, new products, and items that sold out or came back. When nothing changed, it stays quiet.\n\nThe first run saves the starting prices and sends no message. If Slack fails, the new prices are not saved, so the next run reports the changes again.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Get products from Shopify stores**, add a Bearer Auth credential with that token.\n3. In **Send changes to Slack**, connect your Slack account and invite the app to your channel.\n4. In **Settings**, enter your stores, the product limit per store, and the channel name.\n5. Run it once by hand, then publish the workflow.\n\nThe n8n data table is created on the first run. Apify charges per product collected, so start with a low limit.\n\n### Customization\nChange the time in **Every morning at 8**. Raise `minChangePercent` to ignore small changes. The lowest variant price of each product is compared.\n\n### Limits\nWorks with public Shopify stores only. The Apify request must finish within 5 minutes, so split long store lists.",
+        "width": 480,
+        "height": 760
+      },
+      "id": "note-overview",
+      "name": "Overview",
+      "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        240,
-        300
+        -540,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Collect current prices\nReads your settings and gets the products of each store. One row is one product.",
+        "width": 660,
+        "height": 420,
+        "color": 7
+      },
+      "id": "note-collect",
+      "name": "Collect section",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Compare with the last run\nLoads the saved prices and lists what changed. A store seen for the first time only sets its starting prices.",
+        "width": 660,
+        "height": 420,
+        "color": 7
+      },
+      "id": "note-compare",
+      "name": "Compare section",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        700,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Alert, then save\nPosts to Slack only when something changed. New prices are saved after the message is sent.",
+        "width": 900,
+        "height": 420,
+        "color": 7
+      },
+      "id": "note-notify",
+      "name": "Notify section",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1400,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "id": "schedule",
+      "name": "Every morning at 8",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        60,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "s1",
+              "name": "stores",
+              "value": "allbirds.com, gymshark.com",
+              "type": "string"
+            },
+            {
+              "id": "s2",
+              "name": "maxProductsPerStore",
+              "value": 50,
+              "type": "number"
+            },
+            {
+              "id": "s3",
+              "name": "minChangePercent",
+              "value": 1,
+              "type": "number"
+            },
+            {
+              "id": "s4",
+              "name": "slackChannel",
+              "value": "#price-alerts",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "settings",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        260,
+        200
       ]
     },
     {
       "parameters": {
         "method": "POST",
         "url": "https://api.apify.com/v2/acts/trovevault~shopify-products-scraper/run-sync-get-dataset-items",
-        "sendHeaders": true,
-        "headerParameters": {
-          "parameters": [
-            {
-              "name": "Authorization",
-              "value": "=Bearer {{ $env.APIFY_TOKEN }}"
-            },
-            {
-              "name": "Content-Type",
-              "value": "application/json"
-            }
-          ]
-        },
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{}",
+        "jsonBody": "={{ JSON.stringify({ domains: $json.stores.split(',').map(s => s.trim()).filter(Boolean), maxProducts: $json.maxProductsPerStore, outputMode: 'product' }) }}",
         "options": {
-          "timeout": 120000
+          "timeout": 310000
         }
       },
-      "id": "apify-http-run-2",
-      "name": "Run Shopify Products Scraper",
+      "id": "collect",
+      "name": "Get products from Shopify stores",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        500,
-        300
+        480,
+        200
+      ],
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "resource": "table",
+        "operation": "create",
+        "tableName": "Shopify saved prices",
+        "columns": {
+          "column": [
+            {
+              "name": "key",
+              "type": "string"
+            },
+            {
+              "name": "store",
+              "type": "string"
+            },
+            {
+              "name": "title",
+              "type": "string"
+            },
+            {
+              "name": "price",
+              "type": "number"
+            },
+            {
+              "name": "currency",
+              "type": "string"
+            },
+            {
+              "name": "available",
+              "type": "boolean"
+            }
+          ]
+        },
+        "options": {
+          "createIfNotExists": true
+        }
+      },
+      "id": "table",
+      "name": "Create price table if missing",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        760,
+        200
+      ],
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Shopify saved prices"
+        },
+        "returnAll": true
+      },
+      "id": "read",
+      "name": "Read saved prices",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        960,
+        200
+      ],
+      "executeOnce": true,
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "jsCode": "// Compares this run with the prices saved by the last one.\nconst settings = $('Settings').first().json;\nconst products = $('Get products from Shopify stores').all().map((item) => item.json);\nconst saved = new Map(\n\t$('Read saved prices').all().map((item) => item.json).filter((row) => row.key).map((row) => [row.key, row]),\n);\n\nconst rows = products.filter((p) => p.productId && Number.isFinite(p.priceMin));\nconst failed = [...new Set(products.filter((p) => p.error).map((p) => p.store))];\nif (rows.length === 0) {\n\tthrow new Error(`No products came back. Check the store list in Settings.${failed.length ? ` Failed: ${failed.join(', ')}` : ''}`);\n}\n\nconst minChange = Number(settings.minChangePercent) || 0;\nconst knownStores = new Set([...saved.values()].map((row) => row.store));\nconst lines = [];\nconst toSave = new Map();\nconst escape = (text) => String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n\nfor (const p of rows) {\n\tconst key = `${p.store}:${p.productId}`;\n\tif (toSave.has(key)) continue;\n\tconst before = saved.get(key);\n\tconst row = { key, store: p.store, title: p.title, price: p.priceMin, currency: p.currency ?? '', available: Boolean(p.available) };\n\tconst name = `<${p.url}|${escape(p.title)}> (${p.store})`;\n\n\tif (!before) {\n\t\t// A store seen for the first time only sets the starting prices.\n\t\tif (knownStores.has(p.store)) lines.push(`:new: ${name}: new at ${row.price} ${row.currency}`);\n\t\ttoSave.set(key, row);\n\t\tcontinue;\n\t}\n\n\tconst sameCurrency = before.currency === row.currency;\n\tconst change = sameCurrency && before.price > 0 ? ((row.price - before.price) / before.price) * 100 : 0;\n\tif (change !== 0 && Math.abs(change) >= minChange) {\n\t\tconst arrow = change < 0 ? ':small_red_triangle_down:' : ':small_red_triangle:';\n\t\tlines.push(`${arrow} ${name}: ${before.price} to ${row.price} ${row.currency} (${change > 0 ? '+' : ''}${change.toFixed(1)}%)`);\n\t} else if (sameCurrency) {\n\t\t// Keep the old price, so several small steps still add up to an alert.\n\t\trow.price = before.price;\n\t}\n\tif (Boolean(before.available) !== row.available) lines.push(`${name}: ${row.available ? 'back in stock' : 'sold out'}`);\n\tif (row.price !== before.price || row.currency !== before.currency || row.available !== Boolean(before.available)) toSave.set(key, row);\n}\n\nconst shown = lines.slice(0, 30);\nif (lines.length > shown.length) shown.push(`...and ${lines.length - shown.length} more changes.`);\nif (lines.length && failed.length) shown.push(`Could not read: ${failed.join(', ')}`);\n\nreturn [{\n\tjson: {\n\t\tchangeCount: lines.length,\n\t\tcheckedProducts: rows.length,\n\t\tmessage: lines.length ? `*${lines.length} change${lines.length === 1 ? '' : 's'} in ${rows.length} products*\\n${shown.join('\\n')}` : '',\n\t\trowsToSave: [...toSave.values()],\n\t},\n}];\n"
+      },
+      "id": "compare",
+      "name": "Compare prices",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1180,
+        200
       ]
     },
     {
       "parameters": {
-        "mode": "manual",
-        "duplicateItem": false,
-        "assignments": {
-          "assignments": [
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "combinator": "and",
+          "conditions": [
             {
-              "id": "actor-id-field",
-              "name": "actorId",
-              "value": "trovevault/shopify-products-scraper",
-              "type": "string"
-            },
-            {
-              "id": "result-field",
-              "name": "data",
-              "value": "={{ $json }}",
-              "type": "object"
+              "id": "c1",
+              "leftValue": "={{ $json.changeCount }}",
+              "rightValue": 0,
+              "operator": {
+                "type": "number",
+                "operation": "gt"
+              }
             }
           ]
         },
         "options": {}
       },
-      "id": "format-output-3",
-      "name": "Format Output",
-      "type": "n8n-nodes-base.set",
-      "typeVersion": 3.4,
+      "id": "if",
+      "name": "Did anything change?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
       "position": [
-        760,
-        300
+        1460,
+        200
       ]
     },
     {
       "parameters": {
-        "content": "## Shopify Products Scraper\n\n1. Set environment variable `APIFY_TOKEN` in n8n.\n2. Edit the JSON body in **Run Shopify Products Scraper**.\n3. Docs & Store: https://apify.com/trovevault/shopify-products-scraper",
-        "height": 220,
-        "width": 340
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "={{ $('Settings').first().json.slackChannel }}"
+        },
+        "text": "={{ $json.message }}",
+        "otherOptions": {
+          "includeLinkToWorkflow": false,
+          "unfurl_links": false
+        }
       },
-      "id": "sticky-note-4",
-      "name": "Setup Guide",
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
+      "id": "slack",
+      "name": "Send changes to Slack",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.3,
       "position": [
-        220,
-        40
+        1680,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return $('Compare prices').first().json.rowsToSave.map((row) => ({ json: row }));"
+      },
+      "id": "rows",
+      "name": "List prices to save",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1900,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "row",
+        "operation": "upsert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Shopify saved prices"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "key",
+              "condition": "eq",
+              "keyValue": "={{ $json.key }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": null
+        },
+        "options": {}
+      },
+      "id": "save",
+      "name": "Save current prices",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        2120,
+        220
       ]
     }
   ],
   "connections": {
-    "When clicking Execute Workflow": {
+    "Every morning at 8": {
       "main": [
         [
           {
-            "node": "Run Shopify Products Scraper",
+            "node": "Settings",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Run Shopify Products Scraper": {
+    "Settings": {
       "main": [
         [
           {
-            "node": "Format Output",
+            "node": "Get products from Shopify stores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get products from Shopify stores": {
+      "main": [
+        [
+          {
+            "node": "Create price table if missing",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create price table if missing": {
+      "main": [
+        [
+          {
+            "node": "Read saved prices",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read saved prices": {
+      "main": [
+        [
+          {
+            "node": "Compare prices",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Compare prices": {
+      "main": [
+        [
+          {
+            "node": "Did anything change?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Did anything change?": {
+      "main": [
+        [
+          {
+            "node": "Send changes to Slack",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "List prices to save",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send changes to Slack": {
+      "main": [
+        [
+          {
+            "node": "List prices to save",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "List prices to save": {
+      "main": [
+        [
+          {
+            "node": "Save current prices",
             "type": "main",
             "index": 0
           }
@@ -119,9 +444,5 @@
   "settings": {
     "executionOrder": "v1"
   },
-  "meta": {
-    "templateSource": "trovevault-growth-engine",
-    "actorId": "trovevault/shopify-products-scraper",
-    "storeUrl": "https://apify.com/trovevault/shopify-products-scraper"
-  }
+  "pinData": {}
 }

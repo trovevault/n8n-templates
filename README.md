@@ -4,7 +4,7 @@ Ready-to-import `.json` n8n workflows (with setup Sticky Notes) for e-commerce o
 
 ## Quick Start
 1. Pick a workflow `.json` below and import it into n8n (**Workflows → Import from File**).
-2. Set `APIFY_TOKEN` in your n8n environment variables.
+2. Follow the setup note inside the workflow to add your Apify API token.
 
 ## Catalog
 
