@@ -1,4 +1,4 @@
-# n8n Workflow Template: Tour de France Stage & Classification Tables
+# Get Tour de France stage results and standings with n8n
 
 A starter workflow that runs **Tour de France Stage & Classification Tables** (`trovevault/tour-de-france-stage-classification-tables`) from n8n and returns its results. Connect your own destination to it.
 

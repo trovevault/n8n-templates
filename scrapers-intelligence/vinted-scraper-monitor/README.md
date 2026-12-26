@@ -1,4 +1,4 @@
-# n8n Workflow Template: Vinted Scraper & New Listing Monitor
+# Scrape Vinted listings and find new items with n8n
 
 A starter workflow that runs **Vinted Scraper & New Listing Monitor** (`trovevault/vinted-scraper-monitor`) from n8n and returns its results. Connect your own destination to it.
 

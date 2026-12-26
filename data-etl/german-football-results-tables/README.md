@@ -1,4 +1,4 @@
-# n8n Workflow Template: German Football Results & Tables
+# Get German football results and Bundesliga tables with n8n
 
 A starter workflow that runs **German Football Results & Tables** (`trovevault/german-football-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

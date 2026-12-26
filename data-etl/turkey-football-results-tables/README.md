@@ -1,4 +1,4 @@
-# n8n Workflow Template: Turkey Football Results & Tables
+# Get Turkish football results and Super Lig tables with n8n
 
 A starter workflow that runs **Turkey Football Results & Tables** (`trovevault/turkey-football-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

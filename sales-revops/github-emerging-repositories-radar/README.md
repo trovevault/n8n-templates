@@ -1,4 +1,4 @@
-# n8n Workflow Template: GitHub Emerging Repositories Radar
+# Find fast-growing GitHub repositories with n8n
 
 A starter workflow that runs **GitHub Emerging Repositories Radar** (`trovevault/github-emerging-repositories-radar`) from n8n and returns its results. Connect your own destination to it.
 

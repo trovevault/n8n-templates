@@ -1,4 +1,4 @@
-# n8n Workflow Template: Auchan Portugal Prices Scraper
+# Scrape Auchan Portugal grocery prices with n8n
 
 A starter workflow that runs **Auchan Portugal Prices Scraper** (`trovevault/auchan-portugal-prices`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: Instacart Scraper
+# Scrape Instacart grocery prices with n8n
 
 A starter workflow that runs **Instacart Scraper** (`trovevault/instacart-scraper`) from n8n and returns its results. Connect your own destination to it.
 

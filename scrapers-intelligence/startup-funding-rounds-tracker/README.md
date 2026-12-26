@@ -1,4 +1,4 @@
-# n8n Workflow Template: Fundraising Scraper: Startup Funding Rounds Tracker
+# Track startup funding rounds with n8n
 
 A starter workflow that runs **Fundraising Scraper: Startup Funding Rounds Tracker** (`trovevault/startup-funding-rounds-tracker`) from n8n and returns its results. Connect your own destination to it.
 

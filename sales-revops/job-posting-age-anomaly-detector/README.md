@@ -1,4 +1,4 @@
-# n8n Workflow Template: Job Posting Age Anomaly Detector
+# Find old and reposted job ads with n8n
 
 A starter workflow that runs **Job Posting Age Anomaly Detector** (`trovevault/job-posting-age-anomaly-detector`) from n8n and returns its results. Connect your own destination to it.
 

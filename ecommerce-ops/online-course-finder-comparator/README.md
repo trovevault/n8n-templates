@@ -1,4 +1,4 @@
-# n8n Workflow Template: Online Course Finder & Comparator
+# Compare Coursera and Skillshare courses by topic with n8n
 
 A starter workflow that runs **Online Course Finder & Comparator** (`trovevault/online-course-finder-comparator`) from n8n and returns its results. Connect your own destination to it.
 

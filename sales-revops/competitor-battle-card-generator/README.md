@@ -1,4 +1,4 @@
-# n8n Workflow Template: Competitor Battle Card Generator
+# Create sales battle cards for competitors with n8n
 
 A starter workflow that runs **Competitor Battle Card Generator** (`trovevault/competitor-battle-card-generator`) from n8n and returns its results. Connect your own destination to it.
 

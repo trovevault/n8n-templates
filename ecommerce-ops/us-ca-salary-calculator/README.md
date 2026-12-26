@@ -1,4 +1,4 @@
-# n8n Workflow Template: US & Canada Salary Calculator - State & Provincial Net Pay
+# Calculate take-home pay in the US and Canada with n8n
 
 A starter workflow that runs **US & Canada Salary Calculator - State & Provincial Net Pay** (`trovevault/us-ca-salary-calculator`) from n8n and returns its results. Connect your own destination to it.
 

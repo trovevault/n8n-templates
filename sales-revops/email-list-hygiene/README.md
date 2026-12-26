@@ -1,4 +1,4 @@
-# n8n Workflow Template: Email List Hygiene
+# Clean and verify an email list with n8n
 
 A starter workflow that runs **Email List Hygiene** (`trovevault/email-list-hygiene`) from n8n and returns its results. Connect your own destination to it.
 

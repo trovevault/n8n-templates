@@ -1,4 +1,4 @@
-# n8n Workflow Template: CASA SAPO Property Discovery Scraper
+# Scrape CASA SAPO property listings in Portugal with n8n
 
 A starter workflow that runs **CASA SAPO Property Discovery Scraper** (`trovevault/casa-sapo-property-discovery-scraper`) from n8n and returns its results. Connect your own destination to it.
 

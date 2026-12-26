@@ -1,4 +1,4 @@
-# n8n Workflow Template: Movie Box Office Tracker
+# Track movie box office revenue with n8n
 
 A starter workflow that runs **Movie Box Office Tracker** (`trovevault/movie-box-office-tracker`) from n8n and returns its results. Connect your own destination to it.
 

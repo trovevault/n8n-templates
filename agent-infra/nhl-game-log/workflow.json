@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — NHL Game Log: Player & Team Match History",
+  "name": "Get NHL game logs by player or team with Apify",
   "nodes": [
     {
       "parameters": {},
@@ -36,7 +36,7 @@
     },
     {
       "parameters": {
-        "content": "## NHL Game Log: Player & Team Match History\n\n### How it works\nThis starter workflow runs the NHL Game Log: Player & Team Match History Actor on Apify and returns one n8n item per result. Get NHL game logs for any hockey player or team: date, opponent, home or away, result, score and per-game stats such as goals, assists, shots and time on ice. Built for AI agents, bettors and analysts.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run NHL Game Log: Player & Team Match History**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/nhl-game-log\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
+        "content": "## Get NHL game logs by player or team with Apify\n\n### How it works\nThis starter workflow runs the NHL Game Log: Player & Team Match History Actor on Apify and returns one n8n item per result. Get NHL game logs for any hockey player or team: date, opponent, home or away, result, score and per-game stats such as goals, assists, shots and time on ice. Built for AI agents, bettors and analysts.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run NHL Game Log: Player & Team Match History**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/nhl-game-log\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
         "height": 760,
         "width": 480
       },

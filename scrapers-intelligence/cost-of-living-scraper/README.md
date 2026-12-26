@@ -1,4 +1,4 @@
-# n8n Workflow Template: Cost of Living Scraper - Remote Work Score & Budget
+# Compare cost of living between cities with n8n
 
 A starter workflow that runs **Cost of Living Scraper - Remote Work Score & Budget** (`trovevault/cost-of-living-scraper`) from n8n and returns its results. Connect your own destination to it.
 

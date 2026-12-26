@@ -1,4 +1,4 @@
-# n8n Workflow Template: Zomato Scraper
+# Scrape Zomato restaurants and ratings in India with n8n
 
 A starter workflow that runs **Zomato Scraper** (`trovevault/zomato-scraper`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: Tennis Match History: ATP & WTA Player Results
+# Get ATP and WTA tennis match history by player with n8n
 
 A starter workflow that runs **Tennis Match History: ATP & WTA Player Results** (`trovevault/tennis-match-history`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: ERA Portugal Property Scraper
+# Scrape ERA Portugal property listings with n8n
 
 A starter workflow that runs **ERA Portugal Property Scraper** (`trovevault/era-portugal-property-scraper`) from n8n and returns its results. Connect your own destination to it.
 

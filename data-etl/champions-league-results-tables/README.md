@@ -1,4 +1,4 @@
-# n8n Workflow Template: Champions League Results & Tables
+# Get Champions League results and tables with n8n
 
 A starter workflow that runs **Champions League Results & Tables** (`trovevault/champions-league-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

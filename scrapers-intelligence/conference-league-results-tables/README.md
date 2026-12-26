@@ -1,4 +1,4 @@
-# n8n Workflow Template: Conference League Results & Tables
+# Get UEFA Conference League results and tables with n8n
 
 A starter workflow that runs **Conference League Results & Tables** (`trovevault/conference-league-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

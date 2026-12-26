@@ -1,4 +1,4 @@
-# n8n Workflow Template: Gold Cup Results & Tables
+# Get CONCACAF Gold Cup results and tables with n8n
 
 A starter workflow that runs **Gold Cup Results & Tables** (`trovevault/gold-cup-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

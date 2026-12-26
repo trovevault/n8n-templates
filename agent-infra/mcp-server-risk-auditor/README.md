@@ -1,4 +1,4 @@
-# n8n Workflow Template: MCP Server Risk Auditor
+# Audit MCP servers for security risks with n8n
 
 A starter workflow that runs **MCP Server Risk Auditor** (`trovevault/mcp-server-risk-auditor`) from n8n and returns its results. Connect your own destination to it.
 

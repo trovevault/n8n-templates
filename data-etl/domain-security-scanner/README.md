@@ -1,4 +1,4 @@
-# n8n Workflow Template: Domain Security Scanner
+# Scan domains for malware, phishing, and blacklists with n8n
 
 A starter workflow that runs **Domain Security Scanner** (`trovevault/domain-security-scanner`) from n8n and returns its results. Connect your own destination to it.
 

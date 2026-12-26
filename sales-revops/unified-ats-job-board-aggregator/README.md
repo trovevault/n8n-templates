@@ -1,4 +1,4 @@
-# n8n Workflow Template: Unified ATS Job Board Aggregator
+# Collect jobs from Greenhouse, Lever, Ashby, and Workable with n8n
 
 A starter workflow that runs **Unified ATS Job Board Aggregator** (`trovevault/unified-ats-job-board-aggregator`) from n8n and returns its results. Connect your own destination to it.
 

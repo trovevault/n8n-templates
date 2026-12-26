@@ -1,4 +1,4 @@
-# n8n Workflow Template: Event Sponsorship Opportunity Finder
+# Find event sponsorship opportunities with n8n
 
 A starter workflow that runs **Event Sponsorship Opportunity Finder** (`trovevault/event-sponsorship-finder`) from n8n and returns its results. Connect your own destination to it.
 

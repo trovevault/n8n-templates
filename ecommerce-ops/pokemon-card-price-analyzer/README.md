@@ -1,4 +1,4 @@
-# n8n Workflow Template: Pokémon Card Price Analyzer
+# Check Pokémon card prices with n8n
 
 A starter workflow that runs **Pokémon Card Price Analyzer** (`trovevault/pokemon-card-price-analyzer`) from n8n and returns its results. Connect your own destination to it.
 

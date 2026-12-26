@@ -1,4 +1,4 @@
-# n8n Workflow Template: Shopware Products Scraper
+# Scrape Shopware store products and prices with n8n
 
 A starter workflow that runs **Shopware Products Scraper** (`trovevault/shopware-products-scraper`) from n8n and returns its results. Connect your own destination to it.
 

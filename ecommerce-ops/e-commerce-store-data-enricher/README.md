@@ -1,4 +1,4 @@
-# n8n Workflow Template: E-commerce Store Data Enricher
+# Enrich a list of online stores with company data with n8n
 
 A starter workflow that runs **E-commerce Store Data Enricher** (`trovevault/e-commerce-store-data-enricher`) from n8n and returns its results. Connect your own destination to it.
 

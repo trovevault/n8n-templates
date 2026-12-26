@@ -1,4 +1,4 @@
-# n8n Workflow Template: GEO & AI-Readiness Auditor
+# Audit a website for AI search visibility with n8n
 
 A starter workflow that runs **GEO & AI-Readiness Auditor** (`trovevault/geo-ai-readiness-auditor`) from n8n and returns its results. Connect your own destination to it.
 

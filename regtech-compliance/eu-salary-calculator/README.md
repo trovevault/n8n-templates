@@ -1,4 +1,4 @@
-# n8n Workflow Template: EU Salary Calculator - Net Pay Across All 27 EU Countries
+# Calculate net salary in all 27 EU countries with n8n
 
 A starter workflow that runs **EU Salary Calculator - Net Pay Across All 27 EU Countries** (`trovevault/eu-salary-calculator`) from n8n and returns its results. Connect your own destination to it.
 

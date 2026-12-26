@@ -1,4 +1,4 @@
-# n8n Workflow Template: Chess Ratings Aggregator
+# Compare chess player ratings across platforms with n8n
 
 A starter workflow that runs **Chess Ratings Aggregator** (`trovevault/chess-ratings-aggregator`) from n8n and returns its results. Connect your own destination to it.
 

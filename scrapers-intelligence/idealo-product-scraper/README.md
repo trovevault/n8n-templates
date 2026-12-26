@@ -1,4 +1,4 @@
-# n8n Workflow Template: Idealo Product Scraper
+# Scrape idealo product prices with n8n
 
 A starter workflow that runs **Idealo Product Scraper** (`trovevault/idealo-product-scraper`) from n8n and returns its results. Connect your own destination to it.
 

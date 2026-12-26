@@ -1,4 +1,4 @@
-# n8n Workflow Template: Olympic Medal & Event Results Tables
+# Get Olympic medal tables and event results with n8n
 
 A starter workflow that runs **Olympic Medal & Event Results Tables** (`trovevault/olympic-medal-event-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

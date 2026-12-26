@@ -1,4 +1,4 @@
-# n8n Workflow Template: MLB Game Log: Player & Team Match History
+# Get MLB game logs by player or team with n8n
 
 A starter workflow that runs **MLB Game Log: Player & Team Match History** (`trovevault/mlb-game-log`) from n8n and returns its results. Connect your own destination to it.
 

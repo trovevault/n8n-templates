@@ -1,4 +1,4 @@
-# n8n Workflow Template: Apple Music & iTunes Top Charts by Country
+# Get Apple Music and iTunes top charts by country with n8n
 
 A starter workflow that runs **Apple Music & iTunes Top Charts by Country** (`trovevault/apple-music-itunes-charts-by-country`) from n8n and returns its results. Connect your own destination to it.
 

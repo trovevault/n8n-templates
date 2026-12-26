@@ -1,4 +1,4 @@
-# n8n Workflow Template: Google Ads Transparency Scraper
+# Scrape competitor ads from Google Ads Transparency Center with n8n
 
 A starter workflow that runs **Google Ads Transparency Scraper** (`trovevault/google-ads-transparency-scraper`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: Kleinanzeigen Product Scraper
+# Scrape Kleinanzeigen listings and prices with n8n
 
 A starter workflow that runs **Kleinanzeigen Product Scraper** (`trovevault/kleinanzeigen-product-scraper`) from n8n and returns its results. Connect your own destination to it.
 

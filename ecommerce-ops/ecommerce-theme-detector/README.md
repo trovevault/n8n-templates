@@ -1,4 +1,4 @@
-# n8n Workflow Template: E-commerce Theme Detector
+# Detect the theme of Shopify and other online stores with n8n
 
 A starter workflow that runs **E-commerce Theme Detector** (`trovevault/ecommerce-theme-detector`) from n8n and returns its results. Connect your own destination to it.
 

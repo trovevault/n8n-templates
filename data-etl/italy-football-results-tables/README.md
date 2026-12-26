@@ -1,4 +1,4 @@
-# n8n Workflow Template: Italy Football Results & Tables
+# Get Italian football results and Serie A tables with n8n
 
 A starter workflow that runs **Italy Football Results & Tables** (`trovevault/italy-football-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

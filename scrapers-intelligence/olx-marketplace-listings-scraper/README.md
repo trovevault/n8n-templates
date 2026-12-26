@@ -1,4 +1,4 @@
-# n8n Workflow Template: OLX Marketplace Listings Scraper
+# Scrape OLX marketplace listings and prices with n8n
 
 A starter workflow that runs **OLX Marketplace Listings Scraper** (`trovevault/olx-marketplace-listings-scraper`) from n8n and returns its results. Connect your own destination to it.
 

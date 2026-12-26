@@ -1,4 +1,4 @@
-# n8n Workflow Template: AI Commerce Agent Readiness Auditor
+# Check if an online store is ready for AI shopping agents with n8n
 
 A starter workflow that runs **AI Commerce Agent Readiness Auditor** (`trovevault/ai-commerce-agent-readiness-auditor`) from n8n and returns its results. Connect your own destination to it.
 

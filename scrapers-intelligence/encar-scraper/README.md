@@ -1,4 +1,4 @@
-# n8n Workflow Template: Encar Scraper
+# Scrape Encar used car listings in Korea with n8n
 
 A starter workflow that runs **Encar Scraper** (`trovevault/encar-scraper`) from n8n and returns its results. Connect your own destination to it.
 

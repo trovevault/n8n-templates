@@ -1,4 +1,4 @@
-# n8n Workflow Template: Professional Cycling Results & Classifications
+# Get professional cycling results and standings with n8n
 
 A starter workflow that runs **Professional Cycling Results & Classifications** (`trovevault/professional-cycling-results-classifications`) from n8n and returns its results. Connect your own destination to it.
 

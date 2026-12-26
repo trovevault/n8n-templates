@@ -1,4 +1,4 @@
-# n8n Workflow Template: Club World Cup Results & Tables
+# Get Club World Cup results and tables with n8n
 
 A starter workflow that runs **Club World Cup Results & Tables** (`trovevault/club-world-cup-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

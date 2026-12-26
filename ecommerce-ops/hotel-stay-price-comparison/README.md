@@ -1,4 +1,4 @@
-# n8n Workflow Template: Hotel & Stay Price Comparison
+# Compare hotel prices for a stay with n8n
 
 A starter workflow that runs **Hotel & Stay Price Comparison** (`trovevault/hotel-stay-price-comparison`) from n8n and returns its results. Connect your own destination to it.
 

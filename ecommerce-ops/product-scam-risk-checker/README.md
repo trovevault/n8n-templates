@@ -1,4 +1,4 @@
-# n8n Workflow Template: Product Scam Risk Checker
+# Check if an online store is a scam with n8n
 
 A starter workflow that runs **Product Scam Risk Checker** (`trovevault/product-scam-risk-checker`) from n8n and returns its results. Connect your own destination to it.
 

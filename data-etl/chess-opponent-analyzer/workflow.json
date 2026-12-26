@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Chess Opponent Analyzer",
+  "name": "Analyze a chess opponent's games and openings with Apify",
   "nodes": [
     {
       "parameters": {},
@@ -36,7 +36,7 @@
     },
     {
       "parameters": {
-        "content": "## Chess Opponent Analyzer\n\n### How it works\nThis starter workflow runs the Chess Opponent Analyzer Actor on Apify and returns one n8n item per result. Analyzes a chess player's game history and opening repertoire from Lichess, Chess.com, or official tournaments. Extracts ECO statistics, opening trees, performance metrics, recent trends, and surprise detections. Export to PGN or JSON.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run Chess Opponent Analyzer**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/chess-opponent-analyzer\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
+        "content": "## Analyze a chess opponent's games and openings with Apify\n\n### How it works\nThis starter workflow runs the Chess Opponent Analyzer Actor on Apify and returns one n8n item per result. Analyzes a chess player's game history and opening repertoire from Lichess, Chess.com, or official tournaments. Extracts ECO statistics, opening trees, performance metrics, recent trends, and surprise detections. Export to PGN or JSON.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run Chess Opponent Analyzer**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/chess-opponent-analyzer\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
         "height": 760,
         "width": 480
       },

@@ -1,4 +1,4 @@
-# n8n Workflow Template: Mobile Apps Reviews, Downloads and Data
+# Scrape mobile app reviews, ratings, and installs with n8n
 
 A starter workflow that runs **Mobile Apps Reviews, Downloads and Data** (`trovevault/mobile-apps-reviews-downloads-data-scraper`) from n8n and returns its results. Connect your own destination to it.
 

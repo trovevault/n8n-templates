@@ -1,4 +1,4 @@
-# n8n Workflow Template: BigCommerce Products Scraper
+# Scrape BigCommerce store products and prices with n8n
 
 A starter workflow that runs **BigCommerce Products Scraper** (`trovevault/bigcommerce-products-scraper`) from n8n and returns its results. Connect your own destination to it.
 

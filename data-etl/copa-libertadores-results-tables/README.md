@@ -1,4 +1,4 @@
-# n8n Workflow Template: Copa Libertadores Results & Tables
+# Get Copa Libertadores results and tables with n8n
 
 A starter workflow that runs **Copa Libertadores Results & Tables** (`trovevault/copa-libertadores-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

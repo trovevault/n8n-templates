@@ -1,4 +1,4 @@
-# n8n Workflow Template: Multi-LLM Brand Citation & Share-of-Voice Tracker (GEO Monitor)
+# Track brand mentions in ChatGPT and other AI answers with n8n
 
 A starter workflow that runs **Multi-LLM Brand Citation & Share-of-Voice Tracker (GEO Monitor)** (`trovevault/multi-llm-geo-citation-monitor`) from n8n and returns its results. Connect your own destination to it.
 

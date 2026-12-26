@@ -1,4 +1,4 @@
-# n8n Workflow Template: Portugal Supermarket Prices Scraper
+# Compare supermarket prices in Portugal with n8n
 
 A starter workflow that runs **Portugal Supermarket Prices Scraper** (`trovevault/portugal-supermarket-prices`) from n8n and returns its results. Connect your own destination to it.
 

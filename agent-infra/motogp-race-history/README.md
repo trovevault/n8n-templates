@@ -1,4 +1,4 @@
-# n8n Workflow Template: MotoGP Race History: Rider Results incl. Sprints
+# Get MotoGP race and sprint results by rider with n8n
 
 A starter workflow that runs **MotoGP Race History: Rider Results incl. Sprints** (`trovevault/motogp-race-history`) from n8n and returns its results. Connect your own destination to it.
 

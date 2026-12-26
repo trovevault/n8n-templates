@@ -1,4 +1,4 @@
-# n8n Workflow Template: World Cup Results & Tables
+# Get World Cup results and tables with n8n
 
 A starter workflow that runs **World Cup Results & Tables** (`trovevault/world-cup-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

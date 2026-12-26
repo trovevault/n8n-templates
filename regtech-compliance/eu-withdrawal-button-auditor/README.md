@@ -1,4 +1,4 @@
-# n8n Workflow Template: EU Withdrawal Button Compliance Auditor
+# Check online stores for the EU withdrawal button with n8n
 
 A starter workflow that runs **EU Withdrawal Button Compliance Auditor** (`trovevault/eu-withdrawal-button-auditor`) from n8n and returns its results. Connect your own destination to it.
 

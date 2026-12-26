@@ -1,4 +1,4 @@
-# n8n Workflow Template: Airline Reliability & Complaint Benchmark
+# Compare US airlines by delays, cancellations, and complaints with n8n
 
 A starter workflow that runs **Airline Reliability & Complaint Benchmark** (`trovevault/airline-reliability-complaint-benchmark`) from n8n and returns its results. Connect your own destination to it.
 

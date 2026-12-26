@@ -1,4 +1,4 @@
-# n8n Workflow Template: Steam Game Price Tracker
+# Track Steam game prices and discounts with n8n
 
 A starter workflow that runs **Steam Game Price Tracker** (`trovevault/steam-game-price-tracker`) from n8n and returns its results. Connect your own destination to it.
 

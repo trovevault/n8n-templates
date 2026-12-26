@@ -1,4 +1,4 @@
-# n8n Workflow Template: Takealot Product Scraper
+# Scrape Takealot product data and prices with n8n
 
 A starter workflow that runs **Takealot Product Scraper** (`trovevault/takealot-product-scraper`) from n8n and returns its results. Connect your own destination to it.
 

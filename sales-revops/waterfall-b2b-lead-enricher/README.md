@@ -1,4 +1,4 @@
-# n8n Workflow Template: Waterfall B2B Lead & Account Enricher
+# Enrich B2B leads from several data sources with n8n
 
 A starter workflow that runs **Waterfall B2B Lead & Account Enricher** (`trovevault/waterfall-b2b-lead-enricher`) from n8n and returns its results. Connect your own destination to it.
 

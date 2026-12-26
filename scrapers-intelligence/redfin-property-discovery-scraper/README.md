@@ -1,4 +1,4 @@
-# n8n Workflow Template: Redfin Property Discovery Scraper
+# Scrape Redfin property listings with n8n
 
 A starter workflow that runs **Redfin Property Discovery Scraper** (`trovevault/redfin-property-discovery-scraper`) from n8n and returns its results. Connect your own destination to it.
 

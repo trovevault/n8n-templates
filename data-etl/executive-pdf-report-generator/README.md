@@ -1,4 +1,4 @@
-# n8n Workflow Template: Executive PDF & Branded Report Generator
+# Turn data into a branded PDF report with n8n
 
 A starter workflow that runs **Executive PDF & Branded Report Generator** (`trovevault/executive-pdf-report-generator`) from n8n and returns its results. Connect your own destination to it.
 

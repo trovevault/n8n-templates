@@ -1,4 +1,4 @@
-# n8n Workflow Template: Email Domain Blacklist Checker
+# Check if an email domain is blacklisted with n8n
 
 A starter workflow that runs **Email Domain Blacklist Checker** (`trovevault/email-domain-blacklist-checker`) from n8n and returns its results. Connect your own destination to it.
 

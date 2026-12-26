@@ -1,4 +1,4 @@
-# n8n Workflow Template: Eurovision Results & Scoreboards
+# Get Eurovision results and scoreboards with n8n
 
 A starter workflow that runs **Eurovision Results & Scoreboards** (`trovevault/eurovision-results-scoreboards`) from n8n and returns its results. Connect your own destination to it.
 

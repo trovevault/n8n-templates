@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Giro d'Italia Stage & Classification Tables",
+  "name": "Get Giro d'Italia stage results and standings with Apify",
   "nodes": [
     {
       "parameters": {},
@@ -36,7 +36,7 @@
     },
     {
       "parameters": {
-        "content": "## Giro d'Italia Stage & Classification Tables\n\n### How it works\nThis starter workflow runs the Giro d'Italia Stage & Classification Tables Actor on Apify and returns one n8n item per result. Returns Giro d'Italia stage results and stage-by-stage GC, points, mountains, young rider, and team standings.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run Giro d'Italia Stage & Classification Tables**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/giro-ditalia-stage-classification-tables\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
+        "content": "## Get Giro d'Italia stage results and standings with Apify\n\n### How it works\nThis starter workflow runs the Giro d'Italia Stage & Classification Tables Actor on Apify and returns one n8n item per result. Returns Giro d'Italia stage results and stage-by-stage GC, points, mountains, young rider, and team standings.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run Giro d'Italia Stage & Classification Tables**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/giro-ditalia-stage-classification-tables\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
         "height": 760,
         "width": 480
       },

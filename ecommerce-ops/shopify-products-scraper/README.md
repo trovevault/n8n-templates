@@ -1,4 +1,4 @@
-# Get Slack alerts when Shopify store prices change
+# Track Shopify competitor prices and get Slack alerts in n8n
 
 This n8n workflow checks the Shopify stores you list every morning and posts one Slack message with only what changed: prices, new products, and items that sold out or came back. When nothing changed, it stays quiet.
 

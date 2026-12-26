@@ -1,4 +1,4 @@
-# n8n Workflow Template: Competitor Intelligence Scraper – Funnel, Pricing & Conversion
+# Analyze competitor websites, pricing, and funnels with n8n
 
 A starter workflow that runs **Competitor Intelligence Scraper – Funnel, Pricing & Conversion** (`trovevault/competitor-intelligence-scraper---funnel-pricing-conversion`) from n8n and returns its results. Connect your own destination to it.
 

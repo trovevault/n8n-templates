@@ -1,4 +1,4 @@
-# n8n Workflow Template: Swiggy Scraper
+# Scrape Swiggy restaurants and ratings in India with n8n
 
 A starter workflow that runs **Swiggy Scraper** (`trovevault/swiggy-scraper`) from n8n and returns its results. Connect your own destination to it.
 

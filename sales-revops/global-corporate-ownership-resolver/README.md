@@ -1,4 +1,4 @@
-# n8n Workflow Template: Global Corporate Ownership & UBO Graph Resolver
+# Look up company ownership and beneficial owners with n8n
 
 A starter workflow that runs **Global Corporate Ownership & UBO Graph Resolver** (`trovevault/global-corporate-ownership-resolver`) from n8n and returns its results. Connect your own destination to it.
 

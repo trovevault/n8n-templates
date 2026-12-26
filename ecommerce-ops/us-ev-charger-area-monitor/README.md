@@ -1,4 +1,4 @@
-# n8n Workflow Template: US EV Charger Area Monitor
+# Find EV charging stations in any US area with n8n
 
 A starter workflow that runs **US EV Charger Area Monitor** (`trovevault/us-ev-charger-area-monitor`) from n8n and returns its results. Connect your own destination to it.
 

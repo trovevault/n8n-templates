@@ -1,4 +1,4 @@
-# n8n Workflow Template: Europa League Results & Tables
+# Get Europa League results and tables with n8n
 
 A starter workflow that runs **Europa League Results & Tables** (`trovevault/europa-league-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: SEO Fields Scraper
+# Extract title tags, meta descriptions, and SEO data in bulk with n8n
 
 A starter workflow that runs **SEO Fields Scraper** (`trovevault/seo-fields-scraper`) from n8n and returns its results. Connect your own destination to it.
 

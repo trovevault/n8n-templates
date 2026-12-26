@@ -1,4 +1,4 @@
-# n8n Workflow Template: Continente Portugal Prices Scraper
+# Scrape Continente Portugal grocery prices with n8n
 
 A starter workflow that runs **Continente Portugal Prices Scraper** (`trovevault/continente-portugal-prices`) from n8n and returns its results. Connect your own destination to it.
 

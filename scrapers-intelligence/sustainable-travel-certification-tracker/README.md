@@ -1,4 +1,4 @@
-# n8n Workflow Template: Sustainable Travel Certification Tracker
+# Find hotels with sustainable travel certifications with n8n
 
 A starter workflow that runs **Sustainable Travel Certification Tracker** (`trovevault/sustainable-travel-certification-tracker`) from n8n and returns its results. Connect your own destination to it.
 

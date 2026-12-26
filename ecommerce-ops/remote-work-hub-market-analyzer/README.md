@@ -1,4 +1,4 @@
-# n8n Workflow Template: Remote Work Hub Market Analyzer
+# Compare cities for remote work and coworking with n8n
 
 A starter workflow that runs **Remote Work Hub Market Analyzer** (`trovevault/remote-work-hub-market-analyzer`) from n8n and returns its results. Connect your own destination to it.
 

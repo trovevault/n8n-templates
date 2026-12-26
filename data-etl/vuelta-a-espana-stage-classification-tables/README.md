@@ -1,4 +1,4 @@
-# n8n Workflow Template: Vuelta a Espana Stage & Classification Tables
+# Get Vuelta a España stage results and standings with n8n
 
 A starter workflow that runs **Vuelta a Espana Stage & Classification Tables** (`trovevault/vuelta-a-espana-stage-classification-tables`) from n8n and returns its results. Connect your own destination to it.
 

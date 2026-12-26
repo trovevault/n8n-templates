@@ -1,4 +1,4 @@
-# n8n Workflow Template: Marketplace Fee & Profit Calculator
+# Calculate marketplace fees and seller profit with n8n
 
 A starter workflow that runs **Marketplace Fee & Profit Calculator** (`trovevault/marketplace-fee-calculator`) from n8n and returns its results. Connect your own destination to it.
 

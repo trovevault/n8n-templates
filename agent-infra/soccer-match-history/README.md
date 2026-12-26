@@ -1,4 +1,4 @@
-# n8n Workflow Template: Football (Soccer) Match History: Player & Team Results
+# Get soccer match history by player or team with n8n
 
 A starter workflow that runs **Football (Soccer) Match History: Player & Team Results** (`trovevault/soccer-match-history`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: Rumble Creator & Video Signal Monitor
+# Track Rumble creators and videos with n8n
 
 A starter workflow that runs **Rumble Creator & Video Signal Monitor** (`trovevault/rumble-creator-video-signal-monitor`) from n8n and returns its results. Connect your own destination to it.
 

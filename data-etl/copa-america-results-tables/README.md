@@ -1,4 +1,4 @@
-# n8n Workflow Template: Copa America Results & Tables
+# Get Copa America results and tables with n8n
 
 A starter workflow that runs **Copa America Results & Tables** (`trovevault/copa-america-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

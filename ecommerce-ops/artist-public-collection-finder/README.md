@@ -1,4 +1,4 @@
-# n8n Workflow Template: Artist Public Collection Finder
+# Find public collection records for any artist with n8n
 
 A starter workflow that runs **Artist Public Collection Finder** (`trovevault/artist-public-collection-finder`) from n8n and returns its results. Connect your own destination to it.
 

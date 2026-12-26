@@ -1,4 +1,4 @@
-# n8n Workflow Template: MCP Tool Description Optimizer
+# Improve MCP tool descriptions for AI agents with n8n
 
 A starter workflow that runs **MCP Tool Description Optimizer** (`trovevault/mcp-tool-description-optimizer`) from n8n and returns its results. Connect your own destination to it.
 

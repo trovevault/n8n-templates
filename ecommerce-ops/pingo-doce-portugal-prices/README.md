@@ -1,4 +1,4 @@
-# n8n Workflow Template: Pingo Doce Portugal Prices Scraper
+# Scrape Pingo Doce grocery prices in Portugal with n8n
 
 A starter workflow that runs **Pingo Doce Portugal Prices Scraper** (`trovevault/pingo-doce-portugal-prices`) from n8n and returns its results. Connect your own destination to it.
 

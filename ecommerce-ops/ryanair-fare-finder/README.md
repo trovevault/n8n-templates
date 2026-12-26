@@ -1,4 +1,4 @@
-# n8n Workflow Template: Ryanair Fare Finder
+# Find cheap Ryanair flights with n8n
 
 A starter workflow that runs **Ryanair Fare Finder** (`trovevault/ryanair-fare-finder`) from n8n and returns its results. Connect your own destination to it.
 

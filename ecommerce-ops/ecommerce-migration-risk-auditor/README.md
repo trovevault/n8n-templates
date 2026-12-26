@@ -1,4 +1,4 @@
-# n8n Workflow Template: E-Commerce Migration Risk Auditor
+# Audit an online store before a platform migration with n8n
 
 A starter workflow that runs **E-Commerce Migration Risk Auditor** (`trovevault/ecommerce-migration-risk-auditor`) from n8n and returns its results. Connect your own destination to it.
 

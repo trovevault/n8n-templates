@@ -1,4 +1,4 @@
-# n8n Workflow Template: CRM Account Research Agent
+# Research CRM accounts before sales calls with n8n
 
 A starter workflow that runs **CRM Account Research Agent** (`trovevault/crm-account-research-agent`) from n8n and returns its results. Connect your own destination to it.
 

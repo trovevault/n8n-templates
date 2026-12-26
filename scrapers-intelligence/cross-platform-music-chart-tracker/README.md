@@ -1,4 +1,4 @@
-# n8n Workflow Template: Cross-Platform Music Chart Tracker
+# Compare music charts across streaming platforms with n8n
 
 A starter workflow that runs **Cross-Platform Music Chart Tracker** (`trovevault/cross-platform-music-chart-tracker`) from n8n and returns its results. Connect your own destination to it.
 

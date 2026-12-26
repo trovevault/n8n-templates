@@ -1,4 +1,4 @@
-# n8n Workflow Template: Spain Football Results & Tables
+# Get Spanish football results and La Liga tables with n8n
 
 A starter workflow that runs **Spain Football Results & Tables** (`trovevault/spain-football-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

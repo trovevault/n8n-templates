@@ -1,4 +1,4 @@
-# n8n Workflow Template: Best Buy Product Scraper
+# Scrape Best Buy product data and prices with n8n
 
 A starter workflow that runs **Best Buy Product Scraper** (`trovevault/bestbuy-product-scraper`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: KKAMI Product Scraper
+# Scrape KKAMI product data and prices with n8n
 
 A starter workflow that runs **KKAMI Product Scraper** (`trovevault/kkami-products-scraper`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: AutoScout24 Scraper
+# Scrape AutoScout24 car listings and prices with n8n
 
 A starter workflow that runs **AutoScout24 Scraper** (`trovevault/autoscout24-scraper`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — US & Canada Salary Calculator - State & Provincial Net Pay",
+  "name": "Calculate take-home pay in the US and Canada with Apify",
   "nodes": [
     {
       "parameters": {},
@@ -36,7 +36,7 @@
     },
     {
       "parameters": {
-        "content": "## US & Canada Salary Calculator - State & Provincial Net Pay\n\n### How it works\nThis starter workflow runs the US & Canada Salary Calculator - State & Provincial Net Pay Actor on Apify and returns one n8n item per result. Calculate your net take-home pay in the United States or Canada. Includes federal income tax, state/provincial tax for all 50 US states and all Canadian provinces, FICA (Social Security & Medicare), CPP/QPP, EI/QPIP, and self-employment tax. Based on 2026 IRS and CRA rates.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run US & Canada Salary Calculator - State & Provincial Net Pay**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/us-ca-salary-calculator\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
+        "content": "## Calculate take-home pay in the US and Canada with Apify\n\n### How it works\nThis starter workflow runs the US & Canada Salary Calculator - State & Provincial Net Pay Actor on Apify and returns one n8n item per result. Calculate your net take-home pay in the United States or Canada. Includes federal income tax, state/provincial tax for all 50 US states and all Canadian provinces, FICA (Social Security & Medicare), CPP/QPP, EI/QPIP, and self-employment tax. Based on 2026 IRS and CRA rates.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run US & Canada Salary Calculator - State & Provincial Net Pay**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/us-ca-salary-calculator\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
         "height": 760,
         "width": 480
       },

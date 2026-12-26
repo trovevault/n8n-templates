@@ -1,4 +1,4 @@
-# n8n Workflow Template: Job Description Bias And Risk Auditor
+# Check job descriptions for biased language with n8n
 
 A starter workflow that runs **Job Description Bias And Risk Auditor** (`trovevault/jd-bias-compliance-risk-auditor`) from n8n and returns its results. Connect your own destination to it.
 

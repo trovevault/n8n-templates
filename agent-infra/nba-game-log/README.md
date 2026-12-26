@@ -1,4 +1,4 @@
-# n8n Workflow Template: NBA Game Log: Player & Team Match History
+# Get NBA game logs by player or team with n8n
 
 A starter workflow that runs **NBA Game Log: Player & Team Match History** (`trovevault/nba-game-log`) from n8n and returns its results. Connect your own destination to it.
 

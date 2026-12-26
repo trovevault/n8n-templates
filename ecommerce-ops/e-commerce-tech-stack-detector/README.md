@@ -1,4 +1,4 @@
-# n8n Workflow Template: E-Commerce Tech Stack Detector
+# Detect the tech stack of online stores with n8n
 
 A starter workflow that runs **E-Commerce Tech Stack Detector** (`trovevault/e-commerce-tech-stack-detector`) from n8n and returns its results. Connect your own destination to it.
 

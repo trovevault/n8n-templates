@@ -1,4 +1,4 @@
-# n8n Workflow Template: Shazam Charts Scraper by Country, City & Genre
+# Get Shazam charts by country, city, and genre with n8n
 
 A starter workflow that runs **Shazam Charts Scraper by Country, City & Genre** (`trovevault/shazam-charts-by-country-city`) from n8n and returns its results. Connect your own destination to it.
 

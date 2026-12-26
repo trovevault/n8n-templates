@@ -1,4 +1,4 @@
-# n8n Workflow Template: Century 21 Portugal Property Scraper
+# Scrape Century 21 Portugal property listings with n8n
 
 A starter workflow that runs **Century 21 Portugal Property Scraper** (`trovevault/century21-portugal-property-scraper`) from n8n and returns its results. Connect your own destination to it.
 

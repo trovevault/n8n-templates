@@ -1,4 +1,4 @@
-# n8n Workflow Template: Influencer Pricing Calculator - Rates by Platform
+# Calculate influencer rates by platform with n8n
 
 A starter workflow that runs **Influencer Pricing Calculator - Rates by Platform** (`trovevault/influencer-pricing-calculator`) from n8n and returns its results. Connect your own destination to it.
 

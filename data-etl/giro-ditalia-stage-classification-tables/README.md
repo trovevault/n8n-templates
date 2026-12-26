@@ -1,4 +1,4 @@
-# n8n Workflow Template: Giro d'Italia Stage & Classification Tables
+# Get Giro d'Italia stage results and standings with n8n
 
 A starter workflow that runs **Giro d'Italia Stage & Classification Tables** (`trovevault/giro-ditalia-stage-classification-tables`) from n8n and returns its results. Connect your own destination to it.
 

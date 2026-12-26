@@ -1,4 +1,4 @@
-# n8n Workflow Template: Chess Opponent Analyzer
+# Analyze a chess opponent's games and openings with n8n
 
 A starter workflow that runs **Chess Opponent Analyzer** (`trovevault/chess-opponent-analyzer`) from n8n and returns its results. Connect your own destination to it.
 

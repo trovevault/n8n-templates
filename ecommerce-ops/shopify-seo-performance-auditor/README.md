@@ -1,4 +1,4 @@
-# n8n Workflow Template: Shopify SEO & Performance Auditor
+# Audit Shopify store SEO and performance with n8n
 
 A starter workflow that runs **Shopify SEO & Performance Auditor** (`trovevault/shopify-seo-performance-auditor`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: SERP Intent Extractor - Search Intent Classifier
+# Classify search intent from Google results with n8n
 
 A starter workflow that runs **SERP Intent Extractor - Search Intent Classifier** (`trovevault/ai-serp-intent-extractor---search-intent-classifier`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: Netherlands Football Results & Tables
+# Get Dutch football results and Eredivisie tables with n8n
 
 A starter workflow that runs **Netherlands Football Results & Tables** (`trovevault/netherlands-football-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

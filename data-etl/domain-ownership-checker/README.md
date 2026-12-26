@@ -1,4 +1,4 @@
-# n8n Workflow Template: Domain Ownership Checker
+# Look up domain owners in bulk with n8n
 
 A starter workflow that runs **Domain Ownership Checker** (`trovevault/domain-ownership-checker`) from n8n and returns its results. Connect your own destination to it.
 

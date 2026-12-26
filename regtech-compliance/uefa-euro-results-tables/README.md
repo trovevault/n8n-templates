@@ -1,4 +1,4 @@
-# n8n Workflow Template: UEFA Euro Results & Tables
+# Get UEFA Euro results and tables with n8n
 
 A starter workflow that runs **UEFA Euro Results & Tables** (`trovevault/uefa-euro-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

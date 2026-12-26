@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — WooCommerce Products Scraper",
+  "name": "Scrape WooCommerce store products and prices with Apify",
   "nodes": [
     {
       "parameters": {},
@@ -36,7 +36,7 @@
     },
     {
       "parameters": {
-        "content": "## WooCommerce Products Scraper\n\n### How it works\nThis starter workflow runs the WooCommerce Products Scraper Actor on Apify and returns one n8n item per result. Scrape products from WooCommerce stores, category URLs, or product URLs without login or API keys. Extract prices, sale prices, images, ratings, stock status, variations, categories, and tags.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run WooCommerce Products Scraper**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/woocommerce-products-scraper\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
+        "content": "## Scrape WooCommerce store products and prices with Apify\n\n### How it works\nThis starter workflow runs the WooCommerce Products Scraper Actor on Apify and returns one n8n item per result. Scrape products from WooCommerce stores, category URLs, or product URLs without login or API keys. Extract prices, sale prices, images, ratings, stock status, variations, categories, and tags.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run WooCommerce Products Scraper**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/woocommerce-products-scraper\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
         "height": 760,
         "width": 480
       },

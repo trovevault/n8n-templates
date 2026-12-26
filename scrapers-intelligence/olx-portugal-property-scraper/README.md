@@ -1,4 +1,4 @@
-# n8n Workflow Template: OLX Portugal Property Scraper
+# Scrape OLX Portugal property listings with n8n
 
 A starter workflow that runs **OLX Portugal Property Scraper** (`trovevault/olx-portugal-property-scraper`) from n8n and returns its results. Connect your own destination to it.
 

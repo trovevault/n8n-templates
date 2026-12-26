@@ -1,4 +1,4 @@
-# n8n Workflow Template: France Football Results & Tables
+# Get French football results and Ligue 1 tables with n8n
 
 A starter workflow that runs **France Football Results & Tables** (`trovevault/france-football-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

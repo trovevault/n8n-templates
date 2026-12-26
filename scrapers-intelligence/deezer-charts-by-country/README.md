@@ -1,4 +1,4 @@
-# n8n Workflow Template: Deezer Top Charts by Country
+# Get Deezer top charts by country with n8n
 
 A starter workflow that runs **Deezer Top Charts by Country** (`trovevault/deezer-charts-by-country`) from n8n and returns its results. Connect your own destination to it.
 

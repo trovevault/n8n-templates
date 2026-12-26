@@ -1,4 +1,4 @@
-# n8n Workflow Template: Royal LePage Property Discovery Scraper
+# Scrape Royal LePage property listings in Canada with n8n
 
 A starter workflow that runs **Royal LePage Property Discovery Scraper** (`trovevault/royal-lepage-property-discovery-scraper`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: CRM Hygiene & Deduplication Engine
+# Find and merge duplicate CRM contacts with n8n
 
 A starter workflow that runs **CRM Hygiene & Deduplication Engine** (`trovevault/crm-hygiene-deduplication-engine`) from n8n and returns its results. Connect your own destination to it.
 

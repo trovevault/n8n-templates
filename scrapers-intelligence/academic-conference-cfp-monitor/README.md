@@ -1,4 +1,4 @@
-# n8n Workflow Template: Academic Conference CFP & Registration Monitor
+# Track academic conference deadlines and calls for papers with n8n
 
 A starter workflow that runs **Academic Conference CFP & Registration Monitor** (`trovevault/academic-conference-cfp-monitor`) from n8n and returns its results. Connect your own destination to it.
 

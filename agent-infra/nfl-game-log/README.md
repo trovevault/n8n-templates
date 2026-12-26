@@ -1,4 +1,4 @@
-# n8n Workflow Template: NFL Game Log: Player & Team Match History
+# Get NFL game logs by player or team with n8n
 
 A starter workflow that runs **NFL Game Log: Player & Team Match History** (`trovevault/nfl-game-log`) from n8n and returns its results. Connect your own destination to it.
 

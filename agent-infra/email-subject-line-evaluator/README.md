@@ -1,4 +1,4 @@
-# n8n Workflow Template: Email Subject Line A/B Test Evaluator
+# Compare and score email subject lines with n8n
 
 A starter workflow that runs **Email Subject Line A/B Test Evaluator** (`trovevault/email-subject-line-evaluator`) from n8n and returns its results. Connect your own destination to it.
 

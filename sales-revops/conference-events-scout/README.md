@@ -1,4 +1,4 @@
-# n8n Workflow Template: Conference Events Scout
+# Find industry conferences and events with n8n
 
 A starter workflow that runs **Conference Events Scout** (`trovevault/conference-events-scout`) from n8n and returns its results. Connect your own destination to it.
 

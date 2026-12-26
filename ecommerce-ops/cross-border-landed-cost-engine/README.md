@@ -1,4 +1,4 @@
-# n8n Workflow Template: Cross-Border Landed Cost & Marketplace Margin Engine
+# Calculate landed cost and margin for cross-border sales with n8n
 
 A starter workflow that runs **Cross-Border Landed Cost & Marketplace Margin Engine** (`trovevault/cross-border-landed-cost-engine`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: Spotify Top 200 Charts Scraper
+# Get Spotify Top 200 charts by country with n8n
 
 A starter workflow that runs **Spotify Top 200 Charts Scraper** (`trovevault/spotify-daily-top-200-charts-by-country`) from n8n and returns its results. Connect your own destination to it.
 

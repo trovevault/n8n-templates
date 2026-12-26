@@ -1,4 +1,4 @@
-# n8n Workflow Template: PrestaShop Products Scraper
+# Scrape PrestaShop store products and prices with n8n
 
 A starter workflow that runs **PrestaShop Products Scraper** (`trovevault/prestashop-products-scraper`) from n8n and returns its results. Connect your own destination to it.
 

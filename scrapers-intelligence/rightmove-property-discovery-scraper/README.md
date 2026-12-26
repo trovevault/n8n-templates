@@ -1,4 +1,4 @@
-# n8n Workflow Template: Rightmove Property Discovery Scraper
+# Scrape Rightmove property listings with n8n
 
 A starter workflow that runs **Rightmove Property Discovery Scraper** (`trovevault/rightmove-property-discovery-scraper`) from n8n and returns its results. Connect your own destination to it.
 

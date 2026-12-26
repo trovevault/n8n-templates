@@ -1,4 +1,4 @@
-# n8n Workflow Template: Domain History Checker
+# Check domain history and age in bulk with n8n
 
 A starter workflow that runs **Domain History Checker** (`trovevault/domain-history-checker`) from n8n and returns its results. Connect your own destination to it.
 

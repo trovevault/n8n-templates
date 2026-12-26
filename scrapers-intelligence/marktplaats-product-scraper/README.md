@@ -1,4 +1,4 @@
-# n8n Workflow Template: Marktplaats Product Scraper
+# Scrape Marktplaats listings and prices with n8n
 
 A starter workflow that runs **Marktplaats Product Scraper** (`trovevault/marktplaats-product-scraper`) from n8n and returns its results. Connect your own destination to it.
 

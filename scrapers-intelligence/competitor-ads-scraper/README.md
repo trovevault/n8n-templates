@@ -1,4 +1,4 @@
-# n8n Workflow Template: Competitor Ads Scraper
+# Find competitor ads on Google, Meta, TikTok, and LinkedIn with n8n
 
 A starter workflow that runs **Competitor Ads Scraper** (`trovevault/competitor-ads-scraper`) from n8n and returns its results. Connect your own destination to it.
 

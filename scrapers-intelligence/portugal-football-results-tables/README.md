@@ -1,4 +1,4 @@
-# n8n Workflow Template: Portugal Football Results & Tables
+# Get Portuguese football results and Primeira Liga tables with n8n
 
 A starter workflow that runs **Portugal Football Results & Tables** (`trovevault/portugal-football-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

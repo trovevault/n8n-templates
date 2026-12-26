@@ -1,4 +1,4 @@
-# n8n Workflow Template: Michelin Restaurant Finder
+# Find Michelin Guide restaurants by location with n8n
 
 A starter workflow that runs **Michelin Restaurant Finder** (`trovevault/michelin-restaurant-finder`) from n8n and returns its results. Connect your own destination to it.
 

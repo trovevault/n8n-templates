@@ -1,4 +1,4 @@
-# n8n Workflow Template: Formula 1 Race History: Driver & Team Results
+# Get Formula 1 race results by driver or team with n8n
 
 A starter workflow that runs **Formula 1 Race History: Driver & Team Results** (`trovevault/f1-race-history`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: Spotify New Music Friday by Country
+# Get Spotify New Music Friday tracks by country with n8n
 
 A starter workflow that runs **Spotify New Music Friday by Country** (`trovevault/spotify-new-music-friday-by-country`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: E-Commerce Checkout & Conversion Pixel Synthetic Monitor
+# Check that checkout and conversion pixels work with n8n
 
 A starter workflow that runs **E-Commerce Checkout & Conversion Pixel Synthetic Monitor** (`trovevault/ecommerce-checkout-pixel-monitor`) from n8n and returns its results. Connect your own destination to it.
 

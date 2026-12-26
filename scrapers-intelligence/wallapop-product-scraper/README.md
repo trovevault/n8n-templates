@@ -1,4 +1,4 @@
-# n8n Workflow Template: Wallapop Product Scraper
+# Scrape Wallapop listings and prices with n8n
 
 A starter workflow that runs **Wallapop Product Scraper** (`trovevault/wallapop-product-scraper`) from n8n and returns its results. Connect your own destination to it.
 

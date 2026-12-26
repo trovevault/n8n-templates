@@ -1,4 +1,4 @@
-# n8n Workflow Template: Golf Tournament History: PGA, LPGA, DP World & LIV Results
+# Get golf results from PGA, LPGA, DP World, and LIV with n8n
 
 A starter workflow that runs **Golf Tournament History: PGA, LPGA, DP World & LIV Results** (`trovevault/golf-tournament-history`) from n8n and returns its results. Connect your own destination to it.
 

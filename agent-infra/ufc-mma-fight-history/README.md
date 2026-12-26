@@ -1,4 +1,4 @@
-# n8n Workflow Template: UFC & MMA Fight History: Fighter Records & Results
+# Get UFC and MMA fight records by fighter with n8n
 
 A starter workflow that runs **UFC & MMA Fight History: Fighter Records & Results** (`trovevault/ufc-mma-fight-history`) from n8n and returns its results. Connect your own destination to it.
 

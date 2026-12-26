@@ -1,4 +1,4 @@
-# n8n Workflow Template: Portugal SNS Emergency Wait Times Tracker
+# Get hospital emergency wait times in Portugal with n8n
 
 A starter workflow that runs **Portugal SNS Emergency Wait Times Tracker** (`trovevault/portugal-emergency-wait-times-tracker`) from n8n and returns its results. Connect your own destination to it.
 

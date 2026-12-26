@@ -1,4 +1,4 @@
-# n8n Workflow Template: Sanctions, PEP & Adverse-Registry KYB Screener
+# Screen companies and people for sanctions and PEPs with n8n
 
 A starter workflow that runs **Sanctions, PEP & Adverse-Registry KYB Screener** (`trovevault/sanctions-pep-kyb-screener`) from n8n and returns its results. Connect your own destination to it.
 

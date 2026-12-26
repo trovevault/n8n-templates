@@ -1,4 +1,4 @@
-# n8n Workflow Template: Ranked MBA & EMBA Deadline Finder
+# Find MBA and EMBA application deadlines with n8n
 
 A starter workflow that runs **Ranked MBA & EMBA Deadline Finder** (`trovevault/ranked-mba-emba-deadline-finder`) from n8n and returns its results. Connect your own destination to it.
 

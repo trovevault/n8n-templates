@@ -1,4 +1,4 @@
-# n8n Workflow Template: Apify Store README Optimizer
+# Improve Apify Actor READMEs with n8n
 
 A starter workflow that runs **Apify Store README Optimizer** (`trovevault/apify-store-readme-optimizer`) from n8n and returns its results. Connect your own destination to it.
 

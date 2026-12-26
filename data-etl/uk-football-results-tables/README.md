@@ -1,4 +1,4 @@
-# n8n Workflow Template: UK Football Results & Tables
+# Get UK football results and Premier League tables with n8n
 
 A starter workflow that runs **UK Football Results & Tables** (`trovevault/uk-football-results-tables`) from n8n and returns its results. Connect your own destination to it.
 

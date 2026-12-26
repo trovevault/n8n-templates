@@ -1,4 +1,4 @@
-# n8n Workflow Template: Quarterly Earnings Monitor
+# Track quarterly earnings reports with n8n
 
 A starter workflow that runs **Quarterly Earnings Monitor** (`trovevault/quarterly-earnings-monitor`) from n8n and returns its results. Connect your own destination to it.
 

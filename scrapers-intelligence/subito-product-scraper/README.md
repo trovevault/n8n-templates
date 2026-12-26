@@ -1,4 +1,4 @@
-# n8n Workflow Template: Subito.it Product Scraper
+# Scrape Subito.it listings and prices with n8n
 
 A starter workflow that runs **Subito.it Product Scraper** (`trovevault/subito-product-scraper`) from n8n and returns its results. Connect your own destination to it.
 

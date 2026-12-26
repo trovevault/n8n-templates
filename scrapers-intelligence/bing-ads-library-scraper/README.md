@@ -1,4 +1,4 @@
-# n8n Workflow Template: Microsoft Bing Ads Library Scraper
+# Scrape competitor ads from the Microsoft Bing Ads Library with n8n
 
 A starter workflow that runs **Microsoft Bing Ads Library Scraper** (`trovevault/bing-ads-library-scraper`) from n8n and returns its results. Connect your own destination to it.
 

@@ -1,4 +1,4 @@
-# n8n Workflow Template: Gumtree Product Scraper
+# Scrape Gumtree listings and prices with n8n
 
 A starter workflow that runs **Gumtree Product Scraper** (`trovevault/gumtree-product-scraper`) from n8n and returns its results. Connect your own destination to it.
 

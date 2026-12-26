@@ -1,4 +1,4 @@
-# n8n Workflow Template: Keyword Opportunity Finder
+# Find keyword ideas from People Also Ask questions with n8n
 
 A starter workflow that runs **Keyword Opportunity Finder** (`trovevault/keyword-opportunity-finder`) from n8n and returns its results. Connect your own destination to it.
 

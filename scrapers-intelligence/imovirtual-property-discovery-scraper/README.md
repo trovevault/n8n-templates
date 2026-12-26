@@ -1,4 +1,4 @@
-# n8n Workflow Template: Imovirtual Property Discovery Scraper
+# Scrape Imovirtual property listings in Portugal with n8n
 
 A starter workflow that runs **Imovirtual Property Discovery Scraper** (`trovevault/imovirtual-property-discovery-scraper`) from n8n and returns its results. Connect your own destination to it.
 

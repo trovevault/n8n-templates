@@ -1,4 +1,4 @@
-# n8n Workflow Template: US Federal Contracts Scraper
+# Find US federal contract awards by agency or keyword with n8n
 
 A starter workflow that runs **US Federal Contracts Scraper** (`trovevault/federal-contracts-scraper`) from n8n and returns its results. Connect your own destination to it.
 

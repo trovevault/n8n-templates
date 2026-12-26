@@ -1,4 +1,4 @@
-# n8n Workflow Template: WooCommerce Products Scraper
+# Scrape WooCommerce store products and prices with n8n
 
 A starter workflow that runs **WooCommerce Products Scraper** (`trovevault/woocommerce-products-scraper`) from n8n and returns its results. Connect your own destination to it.
 

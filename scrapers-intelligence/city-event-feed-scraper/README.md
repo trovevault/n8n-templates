@@ -1,4 +1,4 @@
-# n8n Workflow Template: City Event Feed Scraper
+# Find local events in any city with n8n
 
 A starter workflow that runs **City Event Feed Scraper** (`trovevault/city-event-feed-scraper`) from n8n and returns its results. Connect your own destination to it.
 

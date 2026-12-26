@@ -1,5 +1,5 @@
 {
-  "name": "TroveVault — Ranked MBA & EMBA Deadline Finder",
+  "name": "Find MBA and EMBA application deadlines with Apify",
   "nodes": [
     {
       "parameters": {},
@@ -36,7 +36,7 @@
     },
     {
       "parameters": {
-        "content": "## Ranked MBA & EMBA Deadline Finder\n\n### How it works\nThis starter workflow runs the Ranked MBA & EMBA Deadline Finder Actor on Apify and returns one n8n item per result. Finds current MBA and EMBA application deadlines from official business school pages. Filter by region, country, and program type for applicant and admissions consulting workflows.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run Ranked MBA & EMBA Deadline Finder**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/ranked-mba-emba-deadline-finder\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
+        "content": "## Find MBA and EMBA application deadlines with Apify\n\n### How it works\nThis starter workflow runs the Ranked MBA & EMBA Deadline Finder Actor on Apify and returns one n8n item per result. Finds current MBA and EMBA application deadlines from official business school pages. Filter by region, country, and program type for applicant and admissions consulting workflows.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run Ranked MBA & EMBA Deadline Finder**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/ranked-mba-emba-deadline-finder\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
         "height": 760,
         "width": 480
       },

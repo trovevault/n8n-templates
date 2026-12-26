@@ -1,4 +1,4 @@
-# n8n Workflow Template: Product Price History & Deal Quality Scorer
+# Check product price history and score deals with n8n
 
 A starter workflow that runs **Product Price History & Deal Quality Scorer** (`trovevault/deal-quality-scorer`) from n8n and returns its results. Connect your own destination to it.
 

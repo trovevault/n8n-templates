@@ -1,4 +1,4 @@
-# n8n Workflow Template: Freelancer Rate Calculator - Hourly, Daily & Retainer
+# Calculate freelance hourly, daily, and retainer rates with n8n
 
 A starter workflow that runs **Freelancer Rate Calculator - Hourly, Daily & Retainer** (`trovevault/freelancer-rate-calculator`) from n8n and returns its results. Connect your own destination to it.
 

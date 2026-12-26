@@ -1,4 +1,4 @@
-# n8n Workflow Template: FINN Eiendom Property Discovery Scraper
+# Scrape FINN.no property listings in Norway with n8n
 
 A starter workflow that runs **FINN Eiendom Property Discovery Scraper** (`trovevault/finn-eiendom-property-discovery-scraper`) from n8n and returns its results. Connect your own destination to it.
 

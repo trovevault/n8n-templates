@@ -1,4 +1,4 @@
-# n8n Workflow Template: RE/MAX Portugal Property Scraper
+# Scrape RE/MAX Portugal property listings with n8n
 
 A starter workflow that runs **RE/MAX Portugal Property Scraper** (`trovevault/remax-portugal-property-scraper`) from n8n and returns its results. Connect your own destination to it.
 

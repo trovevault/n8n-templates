@@ -1,4 +1,4 @@
-# n8n Workflow Template: UK Salary Calculator - PAYE Net Pay by Region
+# Calculate UK take-home pay by region with n8n
 
 A starter workflow that runs **UK Salary Calculator - PAYE Net Pay by Region** (`trovevault/uk-salary-calculator`) from n8n and returns its results. Connect your own destination to it.
 
