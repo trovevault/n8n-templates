@@ -1,0 +1,22 @@
+# Get Italian football results and Serie A tables with n8n
+
+A starter workflow that runs **Italy Football Results & Tables** (`trovevault/italy-football-results-tables`) from n8n and returns its results. Connect your own destination to it.
+
+- **Vertical:** Data Validation & Stateless ETL
+- **Target Personas:** Data Engineers, Backend Developers, Automation Architects
+- **Actor Store Page:** https://apify.com/trovevault/italy-football-results-tables?utm_source=n8n-template&utm_medium=organic&utm_campaign=trovevault-growth-engine&utm_content=italy-football-results-tables
+
+## How to import
+1. Open n8n → **Workflows** → **Import from File** and select the workflow file.
+2. In **Run Italy Football Results & Tables**, add a Bearer Auth credential with your Apify API token.
+3. Adjust the JSON body in the same node. It starts with a working example. Apify bills each run, so keep limits low at first.
+4. Run the workflow, check the output, then connect the next node, such as Slack or Google Sheets.
+
+## Sample Input
+```json
+{
+  "leagues": [
+    "serie-a"
+  ]
+}
+```

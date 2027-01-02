@@ -1,0 +1,74 @@
+{
+  "name": "Compare Coursera and Skillshare courses by topic with Apify",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-manual-1",
+      "name": "Start by hand",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/trovevault~online-course-finder-comparator/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"topic\": \"AI agents\",\n  \"learnerGoal\": \"Learn to build practical AI agent workflows for business automation\",\n  \"platforms\": [\n    \"coursera\",\n    \"skillshare\"\n  ],\n  \"mustHaveCriteria\": [\n    \"hands-on projects\"\n  ],\n  \"maxCoursesPerPlatform\": 5\n}",
+        "options": {
+          "timeout": 310000
+        }
+      },
+      "id": "apify-http-run-2",
+      "name": "Run Online Course Finder & Comparator",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        260,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Compare Coursera and Skillshare courses by topic with Apify\n\n### How it works\nThis starter workflow runs the Online Course Finder & Comparator Actor on Apify and returns one n8n item per result. Find and compare online courses for a learner goal using public Coursera search pages and Skillshare class sitemap discovery. Produces ranked shortlist rows with buyingDecision, goalFitScore, valueForMoneyScore, confidenceTier, missingData and redFlags.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run Online Course Finder & Comparator**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/online-course-finder-comparator\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
+        "height": 760,
+        "width": 480
+      },
+      "id": "sticky-note-4",
+      "name": "Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -540,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Start by hand": {
+      "main": [
+        [
+          {
+            "node": "Run Online Course Finder & Comparator",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateSource": "trovevault-growth-engine",
+    "actorId": "trovevault/online-course-finder-comparator",
+    "storeUrl": "https://apify.com/trovevault/online-course-finder-comparator"
+  }
+}

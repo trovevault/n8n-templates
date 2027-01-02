@@ -1,0 +1,74 @@
+{
+  "name": "Classify search intent from Google results with Apify",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-manual-1",
+      "name": "Start by hand",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/trovevault~ai-serp-intent-extractor---search-intent-classifier/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"keywords\": [\n    \"best robot vacuum cleaner\",\n    \"how to clean carpet\",\n    \"buy dyson v15\",\n    \"coffee shops near me\"\n  ]\n}",
+        "options": {
+          "timeout": 310000
+        }
+      },
+      "id": "apify-http-run-2",
+      "name": "Run SERP Intent Extractor - Search Intent Classifier",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        260,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Classify search intent from Google results with Apify\n\n### How it works\nThis starter workflow runs the SERP Intent Extractor - Search Intent Classifier Actor on Apify and returns one n8n item per result. Scrape Google SERPs and classify search intent as informational, transactional, commercial, navigational, local, or comparative, with intent confidence, funnel stage, content type recommendations, SERP features, and organic results.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run SERP Intent Extractor - Search Intent Classifier**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/ai-serp-intent-extractor---search-intent-classifier\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.\n\n**Video:** [What Does a Google Search Really Mean?](https://www.youtube.com/shorts/huaV9qC69NY)",
+        "height": 760,
+        "width": 480
+      },
+      "id": "sticky-note-4",
+      "name": "Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -540,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Start by hand": {
+      "main": [
+        [
+          {
+            "node": "Run SERP Intent Extractor - Search Intent Classifier",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateSource": "trovevault-growth-engine",
+    "actorId": "trovevault/ai-serp-intent-extractor---search-intent-classifier",
+    "storeUrl": "https://apify.com/trovevault/ai-serp-intent-extractor---search-intent-classifier"
+  }
+}

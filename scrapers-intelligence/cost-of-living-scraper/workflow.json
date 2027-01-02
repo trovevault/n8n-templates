@@ -1,0 +1,74 @@
+{
+  "name": "Compare cost of living between cities with Apify",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-manual-1",
+      "name": "Start by hand",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/trovevault~cost-of-living-scraper/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"cities\": [\n    \"New York\",\n    \"London\",\n    \"Lisbon\",\n    \"Berlin\",\n    \"Bangkok\",\n    \"Buenos Aires\",\n    \"Medellin\",\n    \"Tallinn\",\n    \"Tbilisi\",\n    \"Bali\"\n  ],\n  \"referenceSalary\": 80000\n}",
+        "options": {
+          "timeout": 310000
+        }
+      },
+      "id": "apify-http-run-2",
+      "name": "Run Cost of Living Scraper - Remote Work Score & Budget",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        260,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Compare cost of living between cities with Apify\n\n### How it works\nThis starter workflow runs the Cost of Living Scraper - Remote Work Score & Budget Actor on Apify and returns one n8n item per result. Compare cost of living across cities worldwide with purchasing power calculations, salary stretch factors, and a Remote Work Score. Export data, run via API, schedule and monitor runs, or integrate with other tools.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run Cost of Living Scraper - Remote Work Score & Budget**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/cost-of-living-scraper\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.\n\n**Video:** [Ask Your AI Assistant About Internet Prices](https://www.youtube.com/shorts/fM71d0isThM)",
+        "height": 760,
+        "width": 480
+      },
+      "id": "sticky-note-4",
+      "name": "Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -540,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Start by hand": {
+      "main": [
+        [
+          {
+            "node": "Run Cost of Living Scraper - Remote Work Score & Budget",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateSource": "trovevault-growth-engine",
+    "actorId": "trovevault/cost-of-living-scraper",
+    "storeUrl": "https://apify.com/trovevault/cost-of-living-scraper"
+  }
+}

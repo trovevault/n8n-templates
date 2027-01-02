@@ -1,0 +1,74 @@
+{
+  "name": "Get Formula 1 race results by driver or team with Apify",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-manual-1",
+      "name": "Start by hand",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/trovevault~f1-race-history/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"drivers\": [\n    \"Max Verstappen\"\n  ],\n  \"maxItems\": 10\n}",
+        "options": {
+          "timeout": 310000
+        }
+      },
+      "id": "apify-http-run-2",
+      "name": "Run Formula 1 Race History: Driver & Team Results",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        260,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Get Formula 1 race results by driver or team with Apify\n\n### How it works\nThis starter workflow runs the Formula 1 Race History: Driver & Team Results Actor on Apify and returns one n8n item per result. Get the Grand Prix history of any Formula 1 driver or team: date, race, circuit, grid, finishing position, points, laps and status. Built for AI agents, bettors and analysts.\n\nIt starts by hand and has no destination yet, so you can check the results before you connect the rest of your process.\n\n### Setup\n1. Create an Apify account and copy your API token.\n2. In **Run Formula 1 Race History: Driver & Team Results**, add a Bearer Auth credential with that token.\n3. Edit the JSON body in the same node. It contains a working example.\n4. Run the workflow and check the output.\n\nApify bills each run to your account, so start with a small limit. Prices and all input fields: https://apify.com/trovevault/f1-race-history\n\n### Customization\nReplace the manual trigger with a Schedule Trigger to run it regularly. Connect the last node to Google Sheets, Slack, or a database. A run must finish within 5 minutes.",
+        "height": 760,
+        "width": 480
+      },
+      "id": "sticky-note-4",
+      "name": "Overview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -540,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Start by hand": {
+      "main": [
+        [
+          {
+            "node": "Run Formula 1 Race History: Driver & Team Results",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateSource": "trovevault-growth-engine",
+    "actorId": "trovevault/f1-race-history",
+    "storeUrl": "https://apify.com/trovevault/f1-race-history"
+  }
+}
